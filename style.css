@@ -1,0 +1,329 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+}
+
+
+
+main {
+    background-image: url(bi.jpg);
+    height: 100vh;
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+
+    position: relative;
+    overflow: hidden;
+}
+
+main .box {
+    height: 100vh;
+    width: 100%;
+
+    background-color: rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.contant {
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    z-index: 2;
+    position: relative;
+}
+
+
+header {
+    /* background-color: rgba(0, 0, 0, 0.7);  */
+    background-color: black;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 5%;
+}
+
+nav img {
+    height: 100px;
+    object-fit: contain;
+}
+
+.btn #first {
+    background-color: rgba(171, 168, 168, 0.2);
+    padding: 8px 15px;
+    font-size: 16px;
+    font-weight: 700;
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.6);
+
+    border-radius: 4px;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+.btn #second {
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    font-size: 16px;
+    font-weight: 700;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+
+.contant .bo {
+    font-size: 55px;
+    font-weight: 900;
+}
+
+.bold {
+    font-weight: 900;
+    font-size: 30px;
+    line-height: 1.2;
+}
+
+#smaller {
+    font-weight: 700;
+    font-size: 1.25em;
+    margin-top: 10px;
+    font-family: unset;
+}
+
+#l-smaller {
+    font-weight: 400;
+    font-size: 17px;
+    margin-top: 40px;
+
+
+    font-family: unset;
+}
+
+.inpu {
+    margin-top: 18px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+
+}
+
+#style {
+    /* padding: 15px 20px; */
+    padding: 18px 150px 18px 15px;
+    font-size: 16px;
+    font-weight: 500;
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: 1px solid gray;
+    border-radius: 4px;
+    flex-grow: 1;
+    max-width: 350px;
+    font-weight: 400;
+}
+
+#style2 {
+    font-size: 18px;
+    padding: 15px 55px;
+    font-weight: 700;
+    background-color: red;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 25px;
+}
+
+
+
+
+.contant2 {
+    background-color: black;
+    padding: 50px 0;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#line2 {
+    font-size: 2.5em;
+    font-weight: 700;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.chota-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 0 20px;
+}
+
+.chota-container .box,
+.box1,
+.box2,
+.box3 {
+    height: 300px;
+    width: 280px;
+    background-color: #1a0c20;
+    color: white;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.chota-container .box span {
+    font-size: 1.2em;
+    margin-bottom: 10px;
+    line-height: 1.4;
+}
+
+.bold {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.seperation {
+    height: 5px;
+    background-color: rgb(86, 84, 84);
+}
+
+/* .FAQ{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+} */
+.FAQ {
+   background-color: black;
+   padding-top: 30px;
+   padding-bottom: 30px;
+   
+}
+
+svg {
+    height: 30px;
+    font-weight: bolder;
+    display: flex;
+    position: absolute;
+    right: 12px;
+   fill: white;
+}
+
+h1 {
+    font-size: 40px;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.faq_box{
+
+    padding-bottom: 50px;
+}
+
+
+
+.faq_box span {
+    display: flex;
+    position: relative;
+    flex-direction: column;
+    background-color: rgb(41, 40, 40);
+    color: white;
+    font-weight: 300;
+    
+    width: 80vw;
+    padding: 30px;
+    font-size: 25px;
+    cursor: pointer;
+    margin: 8px auto;  
+    
+
+}
+.email{
+    color: white;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 400;
+
+}
+.faq_box span:hover{
+    background-color: rgba(59, 58, 58, 0.904);
+}
+
+
+footer{
+    background-color: black;
+    color: #969696;
+  
+}
+.question{
+    padding:25px 0;
+    font-size: 17px;
+    margin-left: 10%;
+    margin-right: 10%;
+}
+.grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 12px;
+    margin-left: 10%;
+    margin-right: 10%;
+    
+    
+}
+.grid a{
+    color: #969696;
+    font-size: 15px;
+}
+
+
+#last-btn{
+    background-color: black;
+    color: white;
+    border: 1px solid gray;
+    padding: 5px 20px;
+    border-radius: 3px;
+    margin: 35px 0;
+    margin-left: 10%;
+    margin-right: 10%;
+}
+.para{
+    font-size: 16px;
+    margin-bottom: 20px;
+    margin-left: 10%;
+    margin-right: 10%;
+}
+.para2{
+    font-size: 14px;
+    margin-bottom: 45px;
+    margin-left: 10%;
+    margin-right: 10%;
+}
